@@ -1,5 +1,17 @@
 # PlayGround
 
+## Golden Mile
+
+A self-contained open-city courier driving game. Open `index.html` in a browser, or run `python3 -m http.server 3002` from this directory and visit `http://localhost:3002`.
+
+- **Drive:** WASD or arrow keys
+- **Handbrake:** Space
+- **Boost:** Shift
+- **Toggle navigation map:** M
+- **Pause:** P or Escape
+
+Deliveries repeat with a cash bonus after the final drop. The city is rendered in 2D canvas; wet roads, warm lighting, rain, surface wear and lens effects are stylized renderings rather than a full 3D PBR simulation.
+
 <!-- omgithub:readme:start -->
 ## 🚀 Build, play, and remix with OMGithub
 
